@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebStudio Pro - Создание сайтов для бизнеса</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Block -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <h1 class="header__title">WebStudio Pro</h1>
+            </div>
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li class="header__item">
+                        <a href="#home" class="header__link header__link--active">Главная</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="#about" class="header__link">О нас</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="#services" class="header__link">Услуги</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="portfolio.html" class="header__link">Портфолио</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="blog.html" class="header__link">Блог</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="#contact" class="header__link">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Block -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <h2 class="hero__title">Создаем сайты, которые приносят прибыль</h2>
+                    <p class="hero__text">Современные веб-сайты для малого и среднего бизнеса. Увеличиваем продажи на 30-50% с помощью профессионального дизайна и технической оптимизации.</p>
+                    <div class="hero__stats">
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">150+</span>
+                            <span class="hero__stat-text">сайтов создано</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">98%</span>
+                            <span class="hero__stat-text">довольных клиентов</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">5 лет</span>
+                            <span class="hero__stat-text">на рынке</span>
+                        </div>
+                    </div>
+                    <button class="hero__button">Получить консультацию</button>
+                </div>
+                <div class="hero__image">
+                    <img src="images/hero-image.jpg" alt="WebStudio Pro - создание сайтов" class="hero__img">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="about__container">
+                <h2 class="about__title">Почему выбирают нас</h2>
+                <div class="about__content">
+                    <div class="about__text">
+                        <p class="about__paragraph">WebStudio Pro - это команда опытных разработчиков, которая уже 5 лет помогает малому и среднему бизнесу выходить в интернет и увеличивать продажи.</p>
+                        <p class="about__paragraph">Мы не просто создаем красивые сайты - мы создаем инструменты для роста вашего бизнеса. Каждый проект проходит тщательную аналитику и оптимизацию для максимальной конверсии.</p>
+                    </div>
+                    <div class="about__features">
+                        <div class="about__feature">
+                            <h3 class="about__feature-title">Результат, а не просто сайт</h3>
+                            <p class="about__feature-text">Фокусируемся на увеличении продаж и привлечении клиентов</p>
+                        </div>
+                        <div class="about__feature">
+                            <h3 class="about__feature-title">Современные технологии</h3>
+                            <p class="about__feature-text">Используем БЭМ, React, Node.js для быстрых и надежных сайтов</p>
+                        </div>
+                        <div class="about__feature">
+                            <h3 class="about__feature-title">Полная поддержка</h3>
+                            <p class="about__feature-text">Техническая поддержка 24/7 и бесплатные обновления</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="services__container">
+                <h2 class="services__title">Наши услуги и цены</h2>
+                <div class="services__grid">
+                    <div class="service-card">
+                        <div class="service-card__icon">🌐</div>
+                        <h3 class="service-card__title">Лендинг-страница</h3>
+                        <p class="service-card__text">Одностраничный сайт для привлечения клиентов</p>
+                        <div class="service-card__price">от 25 000 ₽</div>
+                        <ul class="service-card__features">
+                            <li>Адаптивный дизайн</li>
+                            <li>SEO-оптимизация</li>
+                            <li>Форма обратной связи</li>
+                            <li>Интеграция с соцсетями</li>
+                        </ul>
+                        <button class="service-card__button">Заказать</button>
+                    </div>
+                    <div class="service-card service-card--popular">
+                        <div class="service-card__badge">Популярно</div>
+                        <div class="service-card__icon">🏢</div>
+                        <h3 class="service-card__title">Корпоративный сайт</h3>
+                        <p class="service-card__text">Многостраничный сайт для компании</p>
+                        <div class="service-card__price">от 45 000 ₽</div>
+                        <ul class="service-card__features">
+                            <li>До 10 страниц</li>
+                            <li>Админ-панель</li>
+                            <li>Блог/новости</li>
+                            <li>Галерея работ</li>
+                        </ul>
+                        <button class="service-card__button">Заказать</button>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-card__icon">🛒</div>
+                        <h3 class="service-card__title">Интернет-магазин</h3>
+                        <p class="service-card__text">Полнофункциональный магазин с оплатой</p>
+                        <div class="service-card__price">от 80 000 ₽</div>
+                        <ul class="service-card__features">
+                            <li>Каталог товаров</li>
+                            <li>Корзина и оплата</li>
+                            <li>Управление заказами</li>
+                            <li>Интеграция с 1С</li>
+                        </ul>
+                        <button class="service-card__button">Заказать</button>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-card__icon">⚡</div>
+                        <h3 class="service-card__title">Доработка сайта</h3>
+                        <p class="service-card__text">Улучшение существующего сайта</p>
+                        <div class="service-card__price">от 15 000 ₽</div>
+                        <ul class="service-card__features">
+                            <li>Анализ текущего сайта</li>
+                            <li>Оптимизация скорости</li>
+                            <li>Улучшение дизайна</li>
+                            <li>SEO-аудит</li>
+                        </ul>
+                        <button class="service-card__button">Заказать</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="contact__container">
+                <h2 class="contact__title">Свяжитесь с нами</h2>
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <h3 class="contact__info-title">Контактная информация</h3>
+                        <div class="contact__item">
+                            <span class="contact__label">Телефон:</span>
+                            <span class="contact__value">+7 (495) 123-45-67</span>
+                        </div>
+                        <div class="contact__item">
+                            <span class="contact__label">WhatsApp:</span>
+                            <span class="contact__value">+7 (999) 123-45-67</span>
+                        </div>
+                        <div class="contact__item">
+                            <span class="contact__label">Email:</span>
+                            <span class="contact__value">hello@webstudiopro.ru</span>
+                        </div>
+                        <div class="contact__item">
+                            <span class="contact__label">Адрес:</span>
+                            <span class="contact__value">г. Москва, ул. Тверская, д. 15, офис 201</span>
+                        </div>
+                        <div class="contact__item">
+                            <span class="contact__label">Время работы:</span>
+                            <span class="contact__value">Пн-Пт: 9:00-18:00, Сб: 10:00-16:00</span>
+                        </div>
+                    </div>
+                    <form class="contact__form">
+                        <div class="contact__field">
+                            <label class="contact__label" for="name">Имя</label>
+                            <input class="contact__input" type="text" id="name" name="name" required>
+                        </div>
+                        <div class="contact__field">
+                            <label class="contact__label" for="email">Email</label>
+                            <input class="contact__input" type="email" id="email" name="email" required>
+                        </div>
+                        <div class="contact__field">
+                            <label class="contact__label" for="message">Сообщение</label>
+                            <textarea class="contact__textarea" id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button class="contact__button" type="submit">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Block -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3 class="footer__title">WebStudio Pro</h3>
+                    <p class="footer__text">Создаем сайты, которые приносят прибыль. 5 лет опыта, 150+ проектов, 98% довольных клиентов.</p>
+                    <div class="footer__contact">
+                        <p>📞 +7 (495) 123-45-67</p>
+                        <p>✉️ hello@webstudiopro.ru</p>
+                    </div>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Услуги</h3>
+                    <ul class="footer__links">
+                        <li class="footer__item"><a href="#services" class="footer__link">Лендинг-страницы</a></li>
+                        <li class="footer__item"><a href="#services" class="footer__link">Корпоративные сайты</a></li>
+                        <li class="footer__item"><a href="#services" class="footer__link">Интернет-магазины</a></li>
+                        <li class="footer__item"><a href="#services" class="footer__link">Доработка сайтов</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Полезные ссылки</h3>
+                    <ul class="footer__links">
+                        <li class="footer__item"><a href="portfolio.html" class="footer__link">Портфолио</a></li>
+                        <li class="footer__item"><a href="about.html" class="footer__link">О нас</a></li>
+                        <li class="footer__item"><a href="#contact" class="footer__link">Контакты</a></li>
+                        <li class="footer__item"><a href="#" class="footer__link">Блог</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Мы в соцсетях</h3>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link">VKontakte</a>
+                        <a href="#" class="footer__social-link">Telegram</a>
+                        <a href="#" class="footer__social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2024 WebStudio Pro. Все права защищены. ИНН: 1234567890</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

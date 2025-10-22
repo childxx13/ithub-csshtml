@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блог - WebStudio Pro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Block -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <h1 class="header__title">WebStudio Pro</h1>
+            </div>
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li class="header__item">
+                        <a href="index.html" class="header__link">Главная</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="about.html" class="header__link">О нас</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="portfolio.html" class="header__link">Портфолио</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="blog.html" class="header__link header__link--active">Блог</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="index.html#contact" class="header__link">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Block -->
+    <main class="main">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="page-header__container">
+                <h1 class="page-header__title">Блог WebStudio Pro</h1>
+                <p class="page-header__subtitle">Полезные статьи о веб-разработке, дизайне и продвижении сайтов</p>
+            </div>
+        </section>
+
+        <!-- Blog Posts -->
+        <section class="blog">
+            <div class="blog__container">
+                <div class="blog__grid">
+                    <!-- Article 1 -->
+                    <article class="blog-post">
+                        <div class="blog-post__image">
+                            <div class="blog-post__emoji">🔍</div>
+                        </div>
+                        <div class="blog-post__content">
+                            <div class="blog-post__meta">
+                                <span class="blog-post__date">15 января 2024</span>
+                                <span class="blog-post__category">SEO</span>
+                            </div>
+                            <h2 class="blog-post__title">10 способов увеличить конверсию сайта в 2024 году</h2>
+                            <p class="blog-post__excerpt">
+                                Практические советы по оптимизации сайта для увеличения продаж. 
+                                От улучшения UX до A/B тестирования.
+                            </p>
+                            <a href="#" class="blog-post__link">Читать далее →</a>
+                        </div>
+                    </article>
+
+                    <!-- Article 2 -->
+                    <article class="blog-post">
+                        <div class="blog-post__image">
+                            <div class="blog-post__emoji">🎨</div>
+                        </div>
+                        <div class="blog-post__content">
+                            <div class="blog-post__meta">
+                                <span class="blog-post__date">10 января 2024</span>
+                                <span class="blog-post__category">Дизайн</span>
+                            </div>
+                            <h2 class="blog-post__title">Почему БЭМ методология важна для вашего сайта</h2>
+                            <p class="blog-post__excerpt">
+                                Разбираем преимущества БЭМ: от масштабируемости до скорости разработки. 
+                                Реальные примеры из наших проектов.
+                            </p>
+                            <a href="#" class="blog-post__link">Читать далее →</a>
+                        </div>
+                    </article>
+
+                    <!-- Article 3 -->
+                    <article class="blog-post">
+                        <div class="blog-post__image">
+                            <div class="blog-post__emoji">📱</div>
+                        </div>
+                        <div class="blog-post__content">
+                            <div class="blog-post__meta">
+                                <span class="blog-post__date">5 января 2024</span>
+                                <span class="blog-post__category">Мобильные</span>
+                            </div>
+                            <h2 class="blog-post__title">Адаптивный дизайн: как не потерять клиентов</h2>
+                            <p class="blog-post__excerpt">
+                                70% трафика идет с мобильных устройств. Узнайте, как создать 
+                                сайт, который отлично работает на всех экранах.
+                            </p>
+                            <a href="#" class="blog-post__link">Читать далее →</a>
+                        </div>
+                    </article>
+
+                    <!-- Article 4 -->
+                    <article class="blog-post">
+                        <div class="blog-post__image">
+                            <div class="blog-post__emoji">⚡</div>
+                        </div>
+                        <div class="blog-post__content">
+                            <div class="blog-post__meta">
+                                <span class="blog-post__date">28 декабря 2023</span>
+                                <span class="blog-post__category">Оптимизация</span>
+                            </div>
+                            <h2 class="blog-post__title">Скорость загрузки сайта: как ускорить на 50%</h2>
+                            <p class="blog-post__excerpt">
+                                Медленный сайт теряет 40% посетителей. Простые техники 
+                                оптимизации, которые дают быстрый результат.
+                            </p>
+                            <a href="#" class="blog-post__link">Читать далее →</a>
+                        </div>
+                    </article>
+
+                    <!-- Article 5 -->
+                    <article class="blog-post">
+                        <div class="blog-post__image">
+                            <div class="blog-post__emoji">📊</div>
+                        </div>
+                        <div class="blog-post__content">
+                            <div class="blog-post__meta">
+                                <span class="blog-post__date">20 декабря 2023</span>
+                                <span class="blog-post__category">Аналитика</span>
+                            </div>
+                            <h2 class="blog-post__title">Google Analytics 4: настройка для бизнеса</h2>
+                            <p class="blog-post__excerpt">
+                                Правильная настройка аналитики поможет понять, откуда приходят 
+                                клиенты и как улучшить сайт.
+                            </p>
+                            <a href="#" class="blog-post__link">Читать далее →</a>
+                        </div>
+                    </article>
+
+                    <!-- Article 6 -->
+                    <article class="blog-post">
+                        <div class="blog-post__image">
+                            <div class="blog-post__emoji">🔒</div>
+                        </div>
+                        <div class="blog-post__content">
+                            <div class="blog-post__meta">
+                                <span class="blog-post__date">15 декабря 2023</span>
+                                <span class="blog-post__category">Безопасность</span>
+                            </div>
+                            <h2 class="blog-post__title">Защита сайта от хакеров: базовые правила</h2>
+                            <p class="blog-post__excerpt">
+                                Простые меры безопасности, которые защитят ваш сайт от 
+                                большинства атак и взломов.
+                            </p>
+                            <a href="#" class="blog-post__link">Читать далее →</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Newsletter -->
+                <section class="newsletter">
+                    <div class="newsletter__container">
+                        <h2 class="newsletter__title">Подпишитесь на рассылку</h2>
+                        <p class="newsletter__text">
+                            Получайте полезные статьи о веб-разработке и продвижении сайтов прямо на почту
+                        </p>
+                        <form class="newsletter__form">
+                            <input class="newsletter__input" type="email" placeholder="Ваш email" required>
+                            <button class="newsletter__button" type="submit">Подписаться</button>
+                        </form>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Block -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3 class="footer__title">WebStudio Pro</h3>
+                    <p class="footer__text">Создаем сайты, которые приносят прибыль. 5 лет опыта, 150+ проектов, 98% довольных клиентов.</p>
+                    <div class="footer__contact">
+                        <p>📞 +7 (495) 123-45-67</p>
+                        <p>✉️ hello@webstudiopro.ru</p>
+                    </div>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Услуги</h3>
+                    <ul class="footer__links">
+                        <li class="footer__item"><a href="index.html#services" class="footer__link">Лендинг-страницы</a></li>
+                        <li class="footer__item"><a href="index.html#services" class="footer__link">Корпоративные сайты</a></li>
+                        <li class="footer__item"><a href="index.html#services" class="footer__link">Интернет-магазины</a></li>
+                        <li class="footer__item"><a href="index.html#services" class="footer__link">Доработка сайтов</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Полезные ссылки</h3>
+                    <ul class="footer__links">
+                        <li class="footer__item"><a href="portfolio.html" class="footer__link">Портфолио</a></li>
+                        <li class="footer__item"><a href="about.html" class="footer__link">О нас</a></li>
+                        <li class="footer__item"><a href="blog.html" class="footer__link">Блог</a></li>
+                        <li class="footer__item"><a href="index.html#contact" class="footer__link">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Мы в соцсетях</h3>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link">VKontakte</a>
+                        <a href="#" class="footer__social-link">Telegram</a>
+                        <a href="#" class="footer__social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2024 WebStudio Pro. Все права защищены. ИНН: 1234567890</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

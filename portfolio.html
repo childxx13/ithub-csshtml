@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио - WebStudio Pro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Block -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <h1 class="header__title">WebStudio Pro</h1>
+            </div>
+            <nav class="header__nav">
+                <ul class="header__menu">
+                    <li class="header__item">
+                        <a href="index.html" class="header__link">Главная</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="about.html" class="header__link">О нас</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="portfolio.html" class="header__link header__link--active">Портфолио</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="blog.html" class="header__link">Блог</a>
+                    </li>
+                    <li class="header__item">
+                        <a href="index.html#contact" class="header__link">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Block -->
+    <main class="main">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="page-header__container">
+                <h1 class="page-header__title">Наши проекты</h1>
+                <p class="page-header__subtitle">Реальные кейсы увеличения продаж для наших клиентов</p>
+            </div>
+        </section>
+
+        <!-- Portfolio Filter -->
+        <section class="portfolio-filter">
+            <div class="portfolio-filter__container">
+                <div class="portfolio-filter__buttons">
+                    <button class="portfolio-filter__button portfolio-filter__button--active" data-filter="all">Все проекты</button>
+                    <button class="portfolio-filter__button" data-filter="web">Веб-сайты</button>
+                    <button class="portfolio-filter__button" data-filter="mobile">Мобильные приложения</button>
+                    <button class="portfolio-filter__button" data-filter="design">Дизайн</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Grid -->
+        <section class="portfolio">
+            <div class="portfolio__container">
+                <div class="portfolio__grid">
+                    <!-- Project 1 -->
+                    <div class="portfolio-item" data-category="web">
+                        <div class="portfolio-item__image">
+                            <div class="portfolio-item__emoji">🦷</div>
+                            <div class="portfolio-item__overlay">
+                                <button class="portfolio-item__button">Подробнее</button>
+                            </div>
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Стоматология "Белые зубы"</h3>
+                            <p class="portfolio-item__description">
+                                Корпоративный сайт стоматологической клиники. Увеличение записей на 40% за 3 месяца.
+                            </p>
+                            <div class="portfolio-item__result">
+                                <strong>Результат:</strong> +40% записей, +25% конверсия
+                            </div>
+                            <div class="portfolio-item__tags">
+                                <span class="portfolio-item__tag">WordPress</span>
+                                <span class="portfolio-item__tag">БЭМ</span>
+                                <span class="portfolio-item__tag">SEO</span>
+                                <span class="portfolio-item__tag">Формы записи</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="portfolio-item" data-category="web">
+                        <div class="portfolio-item__image">
+                            <div class="portfolio-item__emoji">☕</div>
+                            <div class="portfolio-item__overlay">
+                                <button class="portfolio-item__button">Подробнее</button>
+                            </div>
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Кафе "Уютное место"</h3>
+                            <p class="portfolio-item__description">
+                                Лендинг-страница для кафе с онлайн-заказом. Увеличение заказов на 60%.
+                            </p>
+                            <div class="portfolio-item__result">
+                                <strong>Результат:</strong> +60% заказов, +35% средний чек
+                            </div>
+                            <div class="portfolio-item__tags">
+                                <span class="portfolio-item__tag">HTML5</span>
+                                <span class="portfolio-item__tag">CSS3</span>
+                                <span class="portfolio-item__tag">JavaScript</span>
+                                <span class="portfolio-item__tag">БЭМ</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="portfolio-item" data-category="web">
+                        <div class="portfolio-item__image">
+                            <div class="portfolio-item__emoji">🔧</div>
+                            <div class="portfolio-item__overlay">
+                                <button class="portfolio-item__button">Подробнее</button>
+                            </div>
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Автосервис "Мастер"</h3>
+                            <p class="portfolio-item__description">
+                                Интернет-магазин автозапчастей с каталогом и онлайн-заказом.
+                            </p>
+                            <div class="portfolio-item__result">
+                                <strong>Результат:</strong> +80% продаж, +50% новых клиентов
+                            </div>
+                            <div class="portfolio-item__tags">
+                                <span class="portfolio-item__tag">WordPress</span>
+                                <span class="portfolio-item__tag">WooCommerce</span>
+                                <span class="portfolio-item__tag">БЭМ</span>
+                                <span class="portfolio-item__tag">SEO</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="portfolio-item" data-category="web">
+                        <div class="portfolio-item__image">
+                            <div class="portfolio-item__emoji">💄</div>
+                            <div class="portfolio-item__overlay">
+                                <button class="portfolio-item__button">Подробнее</button>
+                            </div>
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Салон красоты "Элегант"</h3>
+                            <p class="portfolio-item__description">
+                                Лендинг-страница с онлайн-записью и галереей работ.
+                            </p>
+                            <div class="portfolio-item__result">
+                                <strong>Результат:</strong> +45% записей, +30% конверсия
+                            </div>
+                            <div class="portfolio-item__tags">
+                                <span class="portfolio-item__tag">HTML5</span>
+                                <span class="portfolio-item__tag">CSS3</span>
+                                <span class="portfolio-item__tag">БЭМ</span>
+                                <span class="portfolio-item__tag">Формы записи</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="portfolio-item" data-category="web">
+                        <div class="portfolio-item__image">
+                            <div class="portfolio-item__emoji">⚖️</div>
+                            <div class="portfolio-item__overlay">
+                                <button class="portfolio-item__button">Подробнее</button>
+                            </div>
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Юридическая фирма "Правовед"</h3>
+                            <p class="portfolio-item__description">
+                                Корпоративный сайт с блогом и формой консультации.
+                            </p>
+                            <div class="portfolio-item__result">
+                                <strong>Результат:</strong> +55% заявок, +40% трафика
+                            </div>
+                            <div class="portfolio-item__tags">
+                                <span class="portfolio-item__tag">WordPress</span>
+                                <span class="portfolio-item__tag">БЭМ</span>
+                                <span class="portfolio-item__tag">SEO</span>
+                                <span class="portfolio-item__tag">Блог</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="portfolio-item" data-category="web">
+                        <div class="portfolio-item__image">
+                            <div class="portfolio-item__emoji">💪</div>
+                            <div class="portfolio-item__overlay">
+                                <button class="portfolio-item__button">Подробнее</button>
+                            </div>
+                        </div>
+                        <div class="portfolio-item__content">
+                            <h3 class="portfolio-item__title">Фитнес-клуб "Сила"</h3>
+                            <p class="portfolio-item__description">
+                                Лендинг-страница с онлайн-записью на тренировки и абонементы.
+                            </p>
+                            <div class="portfolio-item__result">
+                                <strong>Результат:</strong> +70% записей, +50% продаж абонементов
+                            </div>
+                            <div class="portfolio-item__tags">
+                                <span class="portfolio-item__tag">HTML5</span>
+                                <span class="portfolio-item__tag">CSS3</span>
+                                <span class="portfolio-item__tag">БЭМ</span>
+                                <span class="portfolio-item__tag">Онлайн-запись</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="statistics">
+            <div class="statistics__container">
+                <h2 class="statistics__title">Наша статистика</h2>
+                <div class="statistics__grid">
+                    <div class="statistic-item">
+                        <div class="statistic-item__number">100+</div>
+                        <div class="statistic-item__label">Завершенных проектов</div>
+                    </div>
+                    <div class="statistic-item">
+                        <div class="statistic-item__number">50+</div>
+                        <div class="statistic-item__label">Довольных клиентов</div>
+                    </div>
+                    <div class="statistic-item">
+                        <div class="statistic-item__number">5</div>
+                        <div class="statistic-item__label">Лет опыта</div>
+                    </div>
+                    <div class="statistic-item">
+                        <div class="statistic-item__number">24/7</div>
+                        <div class="statistic-item__label">Поддержка</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <div class="testimonials__container">
+                <h2 class="testimonials__title">Отзывы клиентов</h2>
+                <div class="testimonials__grid">
+                    <div class="testimonial">
+                        <div class="testimonial__content">
+                            <p class="testimonial__text">
+                                "Отличная работа! Команда создала для нас современный сайт, 
+                                который полностью соответствует нашим требованиям. 
+                                Особенно впечатлило использование БЭМ методологии."
+                            </p>
+                        </div>
+                        <div class="testimonial__author">
+                            <div class="testimonial__avatar">
+                                <div class="testimonial__emoji">👩‍💼</div>
+                            </div>
+                            <div class="testimonial__info">
+                                <div class="testimonial__name">Анна Козлова</div>
+                                <div class="testimonial__position">Директор по маркетингу</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial__content">
+                            <p class="testimonial__text">
+                                "Профессиональный подход и качественный результат. 
+                                Сайт работает быстро и стабильно. 
+                                Рекомендую эту команду!"
+                            </p>
+                        </div>
+                        <div class="testimonial__author">
+                            <div class="testimonial__avatar">
+                                <div class="testimonial__emoji">👨‍💼</div>
+                            </div>
+                            <div class="testimonial__info">
+                                <div class="testimonial__name">Михаил Соколов</div>
+                                <div class="testimonial__position">Владелец бизнеса</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial__content">
+                            <p class="testimonial__text">
+                                "Современный дизайн и отличная техническая реализация. 
+                                Код чистый и хорошо структурированный благодаря БЭМ."
+                            </p>
+                        </div>
+                        <div class="testimonial__author">
+                            <div class="testimonial__avatar">
+                                <div class="testimonial__emoji">👩‍💻</div>
+                            </div>
+                            <div class="testimonial__info">
+                                <div class="testimonial__name">Елена Петрова</div>
+                                <div class="testimonial__position">IT-директор</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="cta__container">
+                <div class="cta__content">
+                    <h2 class="cta__title">Готовы начать свой проект?</h2>
+                    <p class="cta__text">
+                        Свяжитесь с нами сегодня и получите бесплатную консультацию по вашему проекту
+                    </p>
+                    <div class="cta__buttons">
+                        <a href="index.html#contact" class="cta__button cta__button--primary">Связаться с нами</a>
+                        <a href="about.html" class="cta__button cta__button--secondary">Узнать больше</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Block -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3 class="footer__title">О компании</h3>
+                    <p class="footer__text">Мы создаем качественные веб-решения с применением методологии БЭМ</p>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Быстрые ссылки</h3>
+                    <ul class="footer__links">
+                        <li class="footer__item"><a href="index.html" class="footer__link">Главная</a></li>
+                        <li class="footer__item"><a href="about.html" class="footer__link">О нас</a></li>
+                        <li class="footer__item"><a href="portfolio.html" class="footer__link">Портфолио</a></li>
+                        <li class="footer__item"><a href="index.html#contact" class="footer__link">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Социальные сети</h3>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link">Facebook</a>
+                        <a href="#" class="footer__social-link">Twitter</a>
+                        <a href="#" class="footer__social-link">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2024 Мой БЭМ Сайт. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="portfolio.js"></script>
+</body>
+</html>
